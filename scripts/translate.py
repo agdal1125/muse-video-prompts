@@ -137,10 +137,16 @@ def plan():
             if "en" in values and row.get("en") and row["en"] not in (values["en"], row["original"]):
                 row["sourceEn"] = row["en"]
             row.update(values)
+    # Syndicated posts can replace paragraph breaks with spaces. Never share on a fuzzy match.
+    known = {(tuple(row["original"].split()), lang): row[lang]
+             for row in records.values() for lang in ("ko", "en") if row.get(lang)}
     for key, row in records.items():
         text = row["original"]
         for lang in ("en", "ko"):
             if row.get(lang):
+                continue
+            if translation := known.get((tuple(text.split()), lang)):
+                row[lang] = translation
                 continue
             parts = []
             for segment in chunks(text.replace("\r\n", "\n").replace("\r", "\n").strip()):

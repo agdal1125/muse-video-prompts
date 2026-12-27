@@ -1,7 +1,31 @@
 {
+  "MV008": {
+    "ko": "얼굴·의상 지시에서 기준 이미지 이름이 빠져 있습니다. 회전 전후 팔의 화면 위치는 원문대로 옮겼습니다.",
+    "en": "The source omits the reference names for face and clothing. The arm positions before and after the roll follow the original."
+  },
+  "MV013": {
+    "ko": "장면과 조명 사이에 맥락 없는 짧은 문구가 있습니다. 번역에서는 대괄호로 구분했습니다.",
+    "en": "An unexplained fragment between setting and lighting is bracketed in the translations."
+  },
+  "MV015": {
+    "ko": "원문에 참조 대상 일부가 비어 있고 마지막 ‘사용법’ 제목 뒤에는 내용이 없습니다.",
+    "en": "Some reference targets are blank in the source. The final usage heading has no instructions."
+  },
+  "MV016": {
+    "ko": "콘티는 3개 숏인데 제외 조건은 5번 숏까지 가리킵니다. 의상과 헤드폰은 4.23초 전환 지시를 확인하세요.",
+    "en": "The storyboard has three shots, but the negative prompt refers to five. Check the clothing and headphone change at 4.23s."
+  },
+  "MV018": {
+    "ko": "요청 비율은 4:3이고 3840×2160은 16:9입니다. 괄호 안은 11.47초짜리 원본의 시각입니다. 검색은 편집본 10초 기준입니다.",
+    "en": "The requested 4:3 conflicts with 3840×2160 (16:9). Parentheses show the 11.47s original. Search follows the 10s edit."
+  },
   "MV021": {
     "ko": "대본과 요청 길이가 다릅니다. 원문의 숏 시각을 유지했습니다.",
     "en": "The shot list and requested duration differ. Cue times follow the source script."
+  },
+  "MV027": {
+    "ko": "‘1/2’ 표기 뒤 5번 숏의 구도와 카메라 지시에서 끝납니다. 8.40초 이후 동작은 휴대폰을 본다는 제목만 있습니다.",
+    "en": "Marked “1/2”, the prompt ends with framing and camera notes for shot 5. Its heading is the only action detail after 8.40s."
   },
   "MV030": {
     "ko": "10초 요청 중 첫 5.1초의 동작만 실려 있습니다.",
@@ -214,5 +238,9 @@
   "twilight-rack-focus-scarf-portrait-turn-away": {
     "ko": "출처의 마지막 연속성 지시가 머리끝 위치를 설명하던 중에 끊깁니다.",
     "en": "The last continuity note in the source breaks off while describing the position of the hair tips."
+  },
+  "neon-street-tweed-selfie-video": {
+    "ko": "원문이 별도 연기 리듬 지시를 언급하지만 그 내용은 제공하지 않습니다.",
+    "en": "The source refers to separate performance timing notes that are absent from the prompt."
   }
 }

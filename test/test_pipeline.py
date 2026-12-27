@@ -80,6 +80,18 @@ class PipelineTests(unittest.TestCase):
             records, jobs = translate.plan()
             self.assertEqual(records["a"]["sourceEn"], "Rain")
 
+    def test_matching_posts_share_full_translations_only(self):
+        posts = {"a": {"original": "雨 10秒"}, "b": {"original": "雨\n10秒", "en": "Rain 10s"},
+                 "c": {"original": "雨 11秒", "sourceEn": "Rain"}}
+        with TemporaryDirectory() as tmp, patch.object(translate, "LOCAL", Path(tmp)), \
+                patch.object(translate, "sources", return_value=posts.items()):
+            sources.save(Path(tmp) / "edits.json", {"a": {"ko": "비 10초"}})
+            records, jobs = translate.plan()
+            self.assertEqual(records["a"]["en"], "Rain 10s")
+            self.assertEqual(records["b"]["ko"], "비 10초")
+            self.assertEqual(records["b"]["original"], "雨\n10秒")
+            self.assertEqual(set(jobs.values()), {("雨 11秒", "en", "c"), ("雨 11秒", "ko", "c")})
+
     def test_asset_references_keep_their_exact_names_and_numbers(self):
         source = "主体 @图片1 场景 @场景1 分镜 @图3"
         for lang, text in (("ko", "@참조 이미지1 @장면 1 @그림 3"), ("en", "@Image 1 @Scene1 @Reference Figure 3")):

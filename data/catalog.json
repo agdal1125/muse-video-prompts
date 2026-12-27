@@ -469,6 +469,10 @@
           "moov": "2ca9e631b242ff46bb189db8886645099d9d4beec7e42f614dda794644a70162",
           "width": 720,
           "height": 1280
+        },
+        "note": {
+          "ko": "얼굴·의상 지시에서 기준 이미지 이름이 빠져 있습니다. 회전 전후 팔의 화면 위치는 원문대로 옮겼습니다.",
+          "en": "The source omits the reference names for face and clothing. The arm positions before and after the roll follow the original."
         }
       }
     ]
@@ -689,7 +693,11 @@
         "date": "2026-10-28",
         "seconds": 10.11,
         "ratio": "9:16",
-        "reference": true
+        "reference": true,
+        "note": {
+          "ko": "장면과 조명 사이에 맥락 없는 짧은 문구가 있습니다. 번역에서는 대괄호로 구분했습니다.",
+          "en": "An unexplained fragment between setting and lighting is bracketed in the translations."
+        }
       }
     ]
   },
@@ -775,6 +783,10 @@
           "moov": "43b7b117d9714e854d76a3ff080a1d3749fe27dd209019272e17e55cf6e98c37",
           "width": 1920,
           "height": 1080
+        },
+        "note": {
+          "ko": "원문에 참조 대상 일부가 비어 있고 마지막 ‘사용법’ 제목 뒤에는 내용이 없습니다.",
+          "en": "Some reference targets are blank in the source. The final usage heading has no instructions."
         }
       }
     ]
@@ -810,7 +822,11 @@
         "date": "2026-10-29",
         "seconds": 8.01,
         "ratio": "9:16",
-        "reference": true
+        "reference": true,
+        "note": {
+          "ko": "콘티는 3개 숏인데 제외 조건은 5번 숏까지 가리킵니다. 의상과 헤드폰은 4.23초 전환 지시를 확인하세요.",
+          "en": "The storyboard has three shots, but the negative prompt refers to five. Check the clothing and headphone change at 4.23s."
+        }
       }
     ]
   },
@@ -896,6 +912,10 @@
           "moov": "c93f66e36ea76a8aae006412fb10a12a4cd09b5b07146642729fa0e60605cbc7",
           "width": 1152,
           "height": 768
+        },
+        "note": {
+          "ko": "요청 비율은 4:3이고 3840×2160은 16:9입니다. 괄호 안은 11.47초짜리 원본의 시각입니다. 검색은 편집본 10초 기준입니다.",
+          "en": "The requested 4:3 conflicts with 3840×2160 (16:9). Parentheses show the 11.47s original. Search follows the 10s edit."
         }
       }
     ]
@@ -1274,7 +1294,11 @@
         "date": "2026-10-31",
         "seconds": 10,
         "ratio": "9:16",
-        "reference": true
+        "reference": true,
+        "note": {
+          "ko": "‘1/2’ 표기 뒤 5번 숏의 구도와 카메라 지시에서 끝납니다. 8.40초 이후 동작은 휴대폰을 본다는 제목만 있습니다.",
+          "en": "Marked “1/2”, the prompt ends with framing and camera notes for shot 5. Its heading is the only action detail after 8.40s."
+        }
       }
     ]
   },
@@ -10759,6 +10783,10 @@
           "moov": "1ead43eb4dc70ecdc1bdf73c4c48a2a520a7e211661d2c6d16ab818b755cebc2",
           "width": 720,
           "height": 1280
+        },
+        "note": {
+          "ko": "원문이 별도 연기 리듬 지시를 언급하지만 그 내용은 제공하지 않습니다.",
+          "en": "The source refers to separate performance timing notes that are absent from the prompt."
         }
       }
     ]
