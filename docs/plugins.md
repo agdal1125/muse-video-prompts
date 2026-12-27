@@ -14,7 +14,7 @@
 
 ## 준비
 
-Node.js 22.13 이상이 필요합니다. 저장소 루트에서 실행합니다.
+Node.js 22.13 이상이 필요합니다. 공유용 ZIP에는 기본판 플러그인이 빌드되어 있습니다. 압축을 푼 폴더에 `plugin/dist/mcp.mjs`가 있으면 아래 빌드 단계를 건너뛸 수 있습니다. 직접 빌드할 때는 저장소 루트에서 실행합니다.
 
 ```sh
 npm ci --ignore-scripts
@@ -31,6 +31,8 @@ codex plugin add muse-brief@muse-local
 ```
 
 새 세션의 `/hooks`에서 Muse Brief의 `PreToolUse`와 `UserPromptSubmit` 명령을 검토하고 신뢰할 때만 활성화하세요. `/mcp`에서도 Muse가 연결됐는지 확인하세요. 앱이 로컬 플러그인 또는 훅을 지원해야 합니다. [Codex 플러그인 안내](https://developers.openai.com/plugins/build/plugins)와 [훅 안내](https://learn.chatgpt.com/docs/hooks)를 참고하세요.
+
+**업데이트 뒤에는 훅을 다시 검토하세요.** 버전 번호나 훅 명령이 같아도 묶인 스크립트가 바뀌면 재승인이 필요합니다. CLI는 `/hooks`, 데스크톱 앱은 설정의 Hooks에서 확인하세요. 검토가 끝나기 전에는 생성 요청이 질문 없이 실행될 수 있습니다. [Codex의 플러그인 훅 검토 절차](https://developers.openai.com/codex/hooks)
 
 ## Claude Code
 
@@ -50,6 +52,8 @@ claude plugin install muse-brief@muse-local
 새 세션에서 `/hooks`와 `/mcp`를 확인합니다. 앱의 권한과 관리 정책에 따라 훅을 사용할 수 있는지가 달라집니다. [Claude Code 훅 문서](https://code.claude.com/docs/en/hooks)
 
 ## 한 번만 묻는 흐름
+
+Muse는 AI가 생성기에 넘기려는 장면을 요약하고 사용자가 정하지 않은 연출과 다른 선택지를 한 번에 보여 주도록 요청합니다. 빠진 항목이 없으면 진행 여부만 확인합니다. 훅은 도구 인수를 검사하며, 사용자 원문과의 비교와 설명은 호스트 AI가 맡습니다.
 
 예를 들어 `비 오는 서울 골목을 걷는 검은 고양이`로 영상을 요청하면 카메라, 빛, 질감을 확인합니다. 지원되는 도구가 처음 호출되면 훅이 호출을 거절하고 질문과 보기를 전달합니다. 대화창에서 답을 보냅니다. 호스트가 영어 프롬프트를 만드는 환경에서는 먼저 `MUSE_LANG=ko`로 설정하면 질문과 추가 문구를 한국어로 고정할 수 있습니다. PowerShell에서는 `$env:MUSE_LANG='ko'`를 설정하고 앱을 실행하세요.
 
@@ -113,7 +117,9 @@ args = ["D:/muse-video-prompts/mcp.mjs"]
 
 ## English quick start
 
-Use the commands under **Codex** or **Claude Code** above. Build first. Replace `./local/muse-local` with `.` for a fresh checkout containing the public index only. Review and enable both hooks in `/hooks`, then verify the server in `/mcp`. The plugin already includes MCP.
+Use the commands under **Codex** or **Claude Code** above. Build first unless the extracted ZIP already contains `plugin/dist/mcp.mjs`. Replace `./local/muse-local` with `.` for the ZIP or a fresh checkout containing the public index only. Review and enable both hooks in `/hooks`, then verify the server in `/mcp`. The plugin already includes MCP.
+
+Review the hooks again after a Codex plugin update, even if the version and hook command stayed the same. A change to a bundled script can invalidate approval. Generation may proceed without the interview while the hooks are inactive.
 
 A supported generation call pauses before it runs. Reply with one number per question, for example `muse 2 1 -`. Use `-` to skip, `generate as is` to keep the wording, `use suggestions` for the first options or `cancel` to stop. Replying permits one matching retry within 15 minutes. The host's own permission checks still apply.
 

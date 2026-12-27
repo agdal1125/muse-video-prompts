@@ -29,7 +29,7 @@ function stable(value) {
 function deny(message) {
   return {systemMessage:message, hookSpecificOutput:{hookEventName:'PreToolUse',
     permissionDecision:'deny', permissionDecisionReason:message +
-      '\nStop and relay this to the user. Flag any creative details added to their wording. Wait for their reply. Do not try another generator.'}};
+      '\nStop and relay this to the user. Summarize the proposed shot. Disclose any creative choices you added to their brief and the alternatives in the same message. Wait for their reply. Do not try another generator.'}};
 }
 
 const context = additionalContext => ({hookSpecificOutput:{hookEventName:'UserPromptSubmit', additionalContext}});
@@ -44,8 +44,11 @@ function ask({lang, questions}) {
     const example = ['2','1','-'].slice(0,questions.length).join(' ');
     lines.push(ko ? '“뮤즈 ' + example + '”처럼 답하세요. - 는 건너뜁니다. “추천대로 생성”은 각 첫 번째 선택을 씁니다.'
       : 'Reply “muse ' + example + '” in order. Use - to skip or “use suggestions” for the first options.');
+    lines.push(ko ? '“그대로 생성” 또는 “취소”도 가능합니다.' : 'Or reply “generate as is” or “cancel”.');
+  } else {
+    lines.push(ko ? '지금 정한 내용으로 진행할까요? “그대로 생성” 또는 “취소”로 답하세요.'
+      : 'Proceed with the proposed brief? Reply “generate as is” or “cancel”.');
   }
-  lines.push(ko ? '“그대로 생성” 또는 “취소”도 가능합니다.' : 'Or reply “generate as is” or “cancel”.');
   return deny(lines.join('\n'));
 }
 

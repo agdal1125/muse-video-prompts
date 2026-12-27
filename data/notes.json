@@ -252,7 +252,19 @@
     "en": "The source breaks off as the camera slows down the slope in the final shot."
   },
   "windblown-hair-pine-three-gazes": {
-    "ko": "출처 제목은 시선이 세 번 마주친다고 하지만 본문은 나무 그늘과 밝은 하늘 앞에서 두 번 눈을 맞춥니다. ‘숲길의 바람과 두 번의 눈맞춤’과 시간 구간이 모두 같습니다.",
-    "en": "The original title says three gazes. The script describes two, in the shade and against the bright sky. All intervals match Two Glances in the Forest Breeze."
+    "ko": "제목은 세 번의 시선을 말합니다. 대본은 두 번의 긴 눈맞춤 사이에 138번 프레임에서 잠깐 정면을 보는 동작을 넣습니다. 294번 프레임 다음에 296번부터 전환을 지정합니다. 295번 동작은 원문에 없습니다.",
+    "en": "The title mentions three gazes. The script names two sustained glances and includes a brief look at the camera in frame 138. The script jumps from frame 294 to a transition at 296. Frame 295 is unspecified."
+  },
+  "forest-breeze-two-glances": {
+    "ko": "의상은 연분홍 카디건과 흰 원피스입니다. 일부 구간은 원피스도 연분홍으로 지시합니다. 294번 프레임 다음에 296번부터 전환을 지정합니다. 295번 동작은 원문에 없습니다.",
+    "en": "The wardrobe pairs a pale pink cardigan with a white dress. Some passages describe the dress itself as pink. The script jumps from frame 294 to a transition at 296. Frame 295 is unspecified."
+  },
+  "girl-by-streetlamp-wind-amusement-park": {
+    "ko": "가로등 장식을 풍선 다발과 코코넛 젤리(椰果) 두 가지로 부릅니다. 기악곡을 지정한 뒤 노래도 언급합니다. 294번 프레임 다음에 296번부터 전환을 지정합니다. 295번 동작은 원문에 없습니다.",
+    "en": "The lamppost decoration is called both a balloon cluster and coconut jelly (椰果). The sound directions mention both an instrumental and singing. The script jumps from frame 294 to a transition at 296. Frame 295 is unspecified."
+  },
+  "windblown-lolita-closeup-fairground-streetlamp": {
+    "ko": "배경은 놀이공원이지만 한 소제목은 바닷가로 되어 있습니다. 음악 지시에 기악곡과 노래가 함께 나옵니다. 294번 프레임 다음에 296번부터 전환을 지정합니다. 295번 동작은 원문에 없습니다.",
+    "en": "The story takes place at a fairground despite a seaside heading. The audio directions mention both instrumental music and singing. The script jumps from frame 294 to a transition at 296. Frame 295 is unspecified."
   }
 }

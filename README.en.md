@@ -6,7 +6,7 @@ Find a scene, jump to a moment in its script and adapt the prompt. Muse Brief as
 
 ## Try it
 
-Open `local/Muse.html` if you already have a local build. From a new checkout, run these commands at the project root with Node.js 22.13 or later.
+Open `local/Muse.html` if you already have a local build. If you received the public ZIP, extract it and open `Muse-public.html`. From a new checkout, run these commands at the project root with Node.js 22.13 or later.
 
 ```sh
 npm ci --ignore-scripts

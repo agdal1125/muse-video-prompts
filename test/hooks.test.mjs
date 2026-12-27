@@ -58,6 +58,18 @@ test('one answer binds session, tool and every argument, retaining normal host p
   blocked(gate(retry,root));
 });
 
+test('a complete brief still pauses for a summary and confirmation in one round', t => {
+  const root = temp(t);
+  const req = tool('A cat walking on a beach. Fixed camera, diffused light, film grain, 8s, 16:9, silent.');
+  const result = gate(req,root);
+  blocked(result);
+  assert.match(result.systemMessage,/Proceed with the proposed brief/);
+  assert.doesNotMatch(result.systemMessage,/suggestions/);
+  assert.match(result.hookSpecificOutput.permissionDecisionReason,/alternatives in the same message/);
+  gate(submit('generate as is'),root);
+  assert.deepEqual(gate(req,root),{});
+});
+
 test('references provided as tool arguments trigger a continuity question', t => {
   const root = temp(t);
   for (const args of [{reference_image:'photo'}, {reference_images:['photo']}, {num_last_images_to_include:1}]) {
