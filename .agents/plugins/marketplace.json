@@ -1,0 +1,20 @@
+{
+  "name": "muse-local",
+  "interface": {
+    "displayName": "Muse Prompt Library"
+  },
+  "plugins": [
+    {
+      "name": "muse-brief",
+      "source": {
+        "source": "local",
+        "path": "./plugin"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.jpg binary
+*.webp binary
+*.woff2 binary
+*.png binary
+# Preserve upstream notices verbatim.
+licenses/*.txt -whitespace

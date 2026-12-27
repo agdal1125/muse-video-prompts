@@ -1,0 +1,16 @@
+{
+  "name": "muse-local",
+  "metadata": {
+    "description": "Local bilingual Muse search, prompt review and generation interviews."
+  },
+  "owner": {
+    "name": "Muse Prompt Library contributors"
+  },
+  "plugins": [
+    {
+      "name": "muse-brief",
+      "source": "./plugin",
+      "description": "Search bilingual Muse scenes and ask up to three questions before image or video generation."
+    }
+  ]
+}

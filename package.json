@@ -1,0 +1,28 @@
+{
+  "name": "muse-video-prompts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Search and refine Muse video and image prompts in Korean and English.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "build:public": "node scripts/build.mjs --public",
+    "test": "node --test test/*.test.mjs",
+    "mcp": "node mcp.mjs",
+    "catalog": "python scripts/catalog.py",
+    "analyze": "python scripts/translate.py --originals && node scripts/analyze.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.6.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "2.6.0",
+    "esbuild": "0.28.2"
+  }
+}

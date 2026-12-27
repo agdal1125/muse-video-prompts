@@ -1,0 +1,218 @@
+{
+  "MV021": {
+    "ko": "대본과 요청 길이가 다릅니다. 원문의 숏 시각을 유지했습니다.",
+    "en": "The shot list and requested duration differ. Cue times follow the source script."
+  },
+  "MV030": {
+    "ko": "10초 요청 중 첫 5.1초의 동작만 실려 있습니다.",
+    "en": "The source describes actions through 5.1s of a 10s request."
+  },
+  "MV033": {
+    "ko": "MV032의 현관 장면에서 이어집니다. 앞 장면과 같은 인물이 옷을 갈아입은 설정입니다.",
+    "en": "Continues the entryway scene in MV032. The same woman has changed outfits."
+  },
+  "MV034": {
+    "ko": "MV033의 다음 편입니다. 원문은 두 번 이긴 뒤에도 세 번째 판을 진행합니다. 10초 안에 대사를 다 넣으려면 먼저 길이를 확인하세요.",
+    "en": "Follows MV033. The source plays a third round after two wins. Check the spoken lines against the 10-second limit."
+  },
+  "MV035": {
+    "ko": "MV034 마지막에 렌즈를 가린 손을 떼며 시작합니다. 맨발 설정과 마지막 슬리퍼 소리가 달라 제작 전에 맞춰 주세요.",
+    "en": "Starts by uncovering the lens after MV034. Reconcile the barefoot costume with the sound of slippers at the end."
+  },
+  "MV036": {
+    "ko": "MV035의 마지막 대사에 이어지는 장면입니다.",
+    "en": "Continues from the last line of MV035."
+  },
+  "MV050": {
+    "ko": "앞서 등장한 주인공을 유지하도록 같은 대화에서 이어 쓰는 예시입니다.",
+    "en": "This follow-up assumes the lead character from earlier in the conversation."
+  },
+  "MV071": {
+    "ko": "배경은 베이징 구도심인데 주변 소리는 서울 주택가로 지정한 원문입니다. 두 지시를 모두 유지했습니다.",
+    "en": "The source sets the scene in old Beijing and requests ambient sound from a Seoul neighborhood. Both directions are preserved."
+  },
+  "MV081": {
+    "ko": "세로 라이브 방송 같은 질감을 요청했지만 출력 조건은 가로 16:9입니다. 연결된 영상은 1152×768입니다.",
+    "en": "The prompt asks for the look of a vertical livestream and specifies landscape 16:9 output. The linked video measures 1152×768."
+  },
+  "MV086": {
+    "ko": "인물 사진을 먼저 준비하세요. 표정이 과하면 미소를 줄이고, 얼굴이 달라지면 얼굴 방향을 고정하고 움직임을 줄입니다.",
+    "en": "Start with a portrait. For an exaggerated expression, ask for a smaller smile. If identity drifts, keep the head angle fixed and reduce movement."
+  },
+  "MV090": {
+    "ko": "가상의 인물 사진 한 장으로 10초 셀카 영상을 만드는 예시입니다. 여러 클립을 이으면 30초 이상으로 늘릴 수 있습니다.",
+    "en": "One fictional portrait anchors each 10s selfie. Join several clips for 30s or more."
+  },
+  "MV103": {
+    "ko": "세로로 촬영하라는 지시와 가로 16:9 출력 조건이 함께 있습니다. 연결된 영상은 가로 1248×704입니다.",
+    "en": "The camera directions call for vertical capture, while the output settings specify 16:9. The linked video is landscape at 1248×704."
+  },
+  "MV104": {
+    "ko": "두 클립을 이어 붙이는 구성입니다. 박자별 동작은 첫 2초까지만 수록됐습니다.",
+    "en": "The plan calls for two clips. The beat sheet stops at 2s."
+  },
+  "MV105": {
+    "ko": "8초 안무 중 박자별 동작은 첫 2초까지만 실려 있습니다.",
+    "en": "The beat sheet covers the first 2s of an 8s dance."
+  },
+  "MV106": {
+    "ko": "목록에는 20초로 표시됐고 원문에는 10초짜리 첫 구간만 있습니다.",
+    "en": "The catalog lists 20s. Only the first 10s segment is supplied."
+  },
+  "MV107": {
+    "ko": "첫 클립의 0~1초 동작을 설명하던 중에 원문이 끝납니다.",
+    "en": "The text cuts off during the first second of choreography."
+  },
+  "MV108": {
+    "ko": "박자별 동작 설명은 2초에서 끝납니다.",
+    "en": "The beat-by-beat directions end at 2s."
+  },
+  "MV111": {
+    "ko": "7.5초 구성 중 박자별 동작은 4초까지 실려 있습니다.",
+    "en": "The clip is 7.5s long. Beat-by-beat directions cover 4s."
+  },
+  "MV121": {
+    "ko": "첫 세 숏의 지시만 있고 3.4초 뒤 동작은 실려 있지 않습니다.",
+    "en": "Only the first three shots are specified, ending at 3.4s."
+  },
+  "MV122": {
+    "ko": "11초 구성 중 개별 숏 설명은 첫 2.5초까지입니다.",
+    "en": "The 11s outline includes shot details for the first 2.5s."
+  },
+  "MV148": {
+    "ko": "클립 6개의 구성 중 첫 클립과 두 번째 클립의 도입만 실려 있습니다.",
+    "en": "The source covers the first clip and opens the second of six."
+  },
+  "MV150": {
+    "ko": "클립별 공통 설정과 감정 흐름 위주로, 장면별 시간표는 없습니다.",
+    "en": "Shared settings and emotional progression are supplied without a timed shot list."
+  },
+  "MV152": {
+    "ko": "Seedance 2에서 본 효과를 Muse로 표현하는 예시입니다.",
+    "en": "The creator used Muse to reproduce an effect seen with Seedance 2."
+  },
+  "MV153": {
+    "ko": "같은 일상 애니메이션에서 매미 소리와 자전거 벨만 남긴 변형도 있습니다.",
+    "en": "The creator also tried keeping only cicadas and a bicycle bell in this slice-of-life animation."
+  },
+  "MV155": {
+    "ko": "네 클립의 공통 설정과 첫 클립 9.2초의 촬영 지시가 실려 있습니다.",
+    "en": "The source includes shared settings for four clips and shot directions for the first 9.2s."
+  },
+  "MV156": {
+    "ko": "목록상 길이는 10초입니다. 대본은 7.1초에 끝납니다.",
+    "en": "Listed as 10s. The shot list ends at 7.1s."
+  },
+  "MV158": {
+    "ko": "참조 영상을 장면별 설명으로 옮긴 뒤 대괄호 안의 내용을 바꿔 쓰는 형식입니다.",
+    "en": "Describe the reference video shot by shot, then replace the bracketed parts with your own story."
+  },
+  "MV161": {
+    "ko": "두 클립 중 첫 클립 6.7초의 촬영 지시만 있습니다.",
+    "en": "Only the first 6.7s clip of two has a shot list."
+  },
+  "MV162": {
+    "ko": "세 클립 중 첫 클립만 소개합니다. 세부 숏은 7초에서 끝납니다.",
+    "en": "Only the first of three clips is described. Detailed shots stop at 7s."
+  },
+  "MV163": {
+    "ko": "원문의 마지막 문장이 도중에 끊깁니다.",
+    "en": "The source ends mid-sentence."
+  },
+  "MV164": {
+    "ko": "전체 구성과 첫 4.3초의 클로즈업 지시만 있습니다.",
+    "en": "The outline includes detailed instructions for the opening 4.3s close-up."
+  },
+  "MV165": {
+    "ko": "두 번째 숏의 설명 도중에 원문이 끊깁니다.",
+    "en": "The source cuts off during the second shot."
+  },
+  "MV186": {
+    "ko": "전체 길이와 마지막 숏의 시간이 다릅니다. 대본의 구간은 그대로 두었습니다.",
+    "en": "The last shot and the stated runtime disagree. The original cues are preserved."
+  },
+  "MV187": {
+    "ko": "원문에 ‘세로형’과 가로 규격인 16:9, 1920×1080이 함께 적혀 있습니다. 생성 전에 화면 방향을 정하세요.",
+    "en": "The source calls for a vertical video but gives landscape dimensions of 16:9 and 1920×1080. Choose the orientation before generating."
+  },
+  "MV188": {
+    "ko": "첫 장면에는 촬영 지시만 있습니다. 구간 표시는 원문에 시간이 적힌 두 번째 장면부터 시작합니다.",
+    "en": "The opening has a camera direction only. Timed cues begin with shot 2, the first shot with a time range."
+  },
+  "MV189": {
+    "ko": "클립 6개 중 첫 9.8초의 대본만 수록됐습니다.",
+    "en": "Only the opening 9.8s script of six clips is included."
+  },
+  "MV191": {
+    "ko": "클립 6개 중 두 번째 클립의 세 번째 숏에서 원문이 끝납니다.",
+    "en": "The text stops at shot 3, partway through clip 2 of 6."
+  },
+  "MV192": {
+    "ko": "클립별 공통 설정과 소품, 감정 흐름만 있고 숏별 시각은 없습니다.",
+    "en": "The source describes shared settings, prop continuity and the emotional arc without individual shot times."
+  },
+  "MV193": {
+    "ko": "원작자는 3분짜리 영상의 출발점으로 한 문장을 썼습니다.",
+    "en": "The creator started the three-minute film with one sentence."
+  },
+  "MV194": {
+    "ko": "작성자가 Meta Muse의 영상 생성 예시로 공개한 문장입니다.",
+    "en": "The author shared this as an example of video generation in Meta Muse."
+  },
+  "MV195": {
+    "ko": "작성자는 한 문장으로 시작해 마음에 들지 않는 부분을 후속 요청으로 고쳤습니다. 제작 시간 2분은 작성자의 설명입니다.",
+    "en": "The author reports a two-minute turnaround and suggests asking for changes in the same conversation."
+  },
+  "MV196": {
+    "ko": "앞서 보낸 천궁 시리즈 게시물 링크가 있어야 장면을 비교할 수 있습니다.",
+    "en": "This request depends on a previously shared post from the Heavenly Palace video series."
+  },
+  "MV197": {
+    "ko": "원본 영상 링크와 인물 참조를 제공한 뒤 후속 지시로 세부를 조정하는 예시입니다.",
+    "en": "The workflow starts with a video link and a character reference, then iterates on details."
+  },
+  "MV198": {
+    "ko": "원작자가 10초 영상용으로 쓴 짧은 요청입니다.",
+    "en": "The author used this short prompt for a 10s video."
+  },
+  "MV199": {
+    "ko": "이미지가 여러 장 첨부된 게시물을 먼저 공유합니다. 각 사진을 별도 영상의 출발점으로 삼습니다.",
+    "en": "Provide a post containing several photos first. Each photo becomes the starting point for a separate clip."
+  },
+  "MV202": {
+    "ko": "대화에 먼저 참조 영상 링크를 넣습니다. 비슷한 영상 10편을 요청하는 예시입니다.",
+    "en": "Share the example video first. The request asks for ten videos."
+  },
+  "MV203": {
+    "ko": "같은 대화에서 만든 송나라풍 영상의 색감과 분위기를 이어 가는 아침 장면입니다.",
+    "en": "The morning scene continues the visual style of an earlier Song dynasty clip in the conversation."
+  },
+  "MV204": {
+    "ko": "원작자는 10초짜리 테이크 두 개를 이어 만들었다고 설명합니다.",
+    "en": "The creator describes making this piece in two 10s takes."
+  },
+  "seaside-denim-girl-handheld-selfie-one-take": {
+    "ko": "원문은 9.66초부터 10초까지를 ‘마지막 6프레임’으로 부릅니다. 30fps 기준 약 10프레임이므로 이동은 초 단위를 따릅니다.",
+    "en": "The script calls 9.66–10s the last six frames. This is about ten frames at 30fps. Cues follow the times."
+  },
+  "night-street-selfie-handheld-move": {
+    "ko": "원문에 턱선 단발과 가슴 아래로 오는 머리가 모두 등장합니다. 흑백 트위드와 파란 바탕색 지시도 섞여 있어 생성 전에 선택하세요.",
+    "en": "The author mentions both a chin-length bob and hair below the chest, and both black-and-white tweed and a blue base. Choose the intended details before use."
+  },
+  "handheld-forest-selfie-waist-orbit": {
+    "ko": "잔꽃 원피스를 지정하면서 프린트가 들어간 원피스를 제외하라고 합니다. 원단의 무늬와 인쇄 여부를 구분해 주세요.",
+    "en": "The script asks for a small floral pattern but excludes printed dresses. Specify whether the flowers are woven, embroidered or printed."
+  },
+  "handheld-selfie-beige-trench-dress-waist-transition": {
+    "ko": "첫 1초를 전신으로 고정하라는 설명과 0.34초부터 카메라를 내리라는 구간 지시가 겹칩니다. 원문의 시각을 유지했습니다.",
+    "en": "The opening calls for a full-body hold for one second, but the downward move starts at 0.34s. Times follow the source script."
+  },
+  "black-top-girl-window-phone-selfie-one-take": {
+    "ko": "8초 원테이크입니다. 개요에 얼굴로 돌아오는 과정이 있지만 초 단위 설명은 3.98초에서 끊깁니다.",
+    "en": "An 8s take. The overview describes returning to the face, but the timed instructions stop at 3.98s."
+  },
+  "twilight-rack-focus-scarf-portrait-turn-away": {
+    "ko": "출처의 마지막 연속성 지시가 머리끝 위치를 설명하던 중에 끊깁니다.",
+    "en": "The last continuity note in the source breaks off while describing the position of the hair tips."
+  }
+}

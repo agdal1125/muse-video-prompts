@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "muse-brief",
+  "version": "1.0.0",
+  "description": "Search bilingual Muse scenes and ask up to three questions before image or video generation.",
+  "author": {
+    "name": "Muse Prompt Library contributors"
+  },
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true,
+      "hooks": "./hooks/hooks.json",
+      "interface": {
+        "displayName": "Muse Brief",
+        "brandColor": "#FF7956",
+        "logo": "./.claude-plugin/icon.png",
+        "composerIcon": "./.claude-plugin/icon.png",
+        "shortDescription": "Search Muse and check creative choices before generation.",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "영상 생성 전에 빠진 연출만 짧게 물어봐 줘.",
+          "Find a scene in Muse and help me adapt its prompt."
+        ]
+      }
+    }
+  }
+}

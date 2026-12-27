@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-SCRIPT_HASH'; style-src 'unsafe-inline'; img-src data: https://img.museaigen.com https://pbs.twimg.com; media-src https://video.twimg.com https://img.museaigen.com; font-src data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="MARK_URL">
+<title>Muse · 프롬프트 라이브러리</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header>
+  <div class="shell bar">
+    <a id="brand" href="#library"><img src="MARK_URL" alt="" width="40" height="32">Muse</a>
+    <label id="searchBox">
+      <input id="query" type="search" maxlength="256" spellcheck="false" autocomplete="off">
+      <kbd>/</kbd>
+    </label>
+    <div class="tools">
+      <button id="about" class="icon"></button>
+      <button id="language"></button>
+      <button id="studio" class="primary"></button>
+    </div>
+  </div>
+</header>
+<main class="shell">
+  <section id="library">
+    <h1 class="sr" id="heading"></h1>
+    <div class="navrow">
+      <div id="kinds"></div>
+      <div class="filters">
+        <label class="switch"><input type="checkbox" id="preview"><span></span></label>
+        <button id="filters" class="outline" aria-expanded="false" aria-controls="filterPanel"></button>
+        <div id="filterPanel" hidden></div>
+      </div>
+    </div>
+    <div class="categoryRow">
+      <div id="categories"></div>
+      <button class="icon" id="previous" hidden></button>
+      <button class="icon" id="next" hidden></button>
+    </div>
+    <div class="summary"><span id="found" class="sr" role="status"></span><button class="link" id="reset" hidden></button></div>
+    <div id="grid"></div>
+    <button id="more" class="outline" hidden></button>
+  </section>
+  <section id="editor" hidden></section>
+</main>
+<footer class="shell"><span>Muse</span><div id="credits"></div></footer>
+<dialog id="detail" aria-labelledby="sceneTitle"></dialog>
+<dialog id="notice" aria-labelledby="noticeTitle"></dialog>
+<div id="toast" role="status"></div>
+<noscript>검색하려면 자바스크립트를 켜세요. Enable JavaScript to search the library.</noscript>
+<script type="application/json" id="payload"><!--DATA--></script>
+<script>/*APP*/</script>
+</body>
+</html>
