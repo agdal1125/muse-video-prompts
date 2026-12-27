@@ -33,7 +33,7 @@ npm run build
 
 ## 기기 안에서 한영 번역하기
 
-이 작업 폴더의 교정본은 `local/edits.json`에 있습니다. 다른 컴퓨터에서 같은 전문을 사용하려면 `local/prompts.json`을 개인용으로 옮기고 교정본도 함께 백업하세요. 고정된 출처와 교정본이 있으면 `python scripts/translate.py --check`에서 남은 조각이 0개인지 확인한 후 `python scripts/translate.py`와 `npm run build`만 실행하면 됩니다. Git으로 복제한 저장소에는 개인용 파일이 없습니다.
+처음 복제한 저장소에는 개인용 번역과 교정본이 없습니다. 기존 작업을 옮길 때는 `local/prompts.json`과 직접 만든 `local/edits.json`을 함께 백업하세요. 고정된 출처와 교정본이 있으면 `python scripts/translate.py --check`에서 남은 조각이 0개인지 확인한 후 `python scripts/translate.py`와 `npm run build`만 실행하면 됩니다.
 
 이미 `local/prompts.json`이 있으면 다시 번역할 필요가 없습니다. 이 단계만 [llama.cpp](https://github.com/ggml-org/llama.cpp/releases/tag/b13726)의 `llama-server`와 [Hy-MT3 1.8B GGUF](https://huggingface.co/tencent/Hy-MT3-1.8B-GGUF/tree/02969629feae5b30a9c084179517a5de188f8862)가 필요합니다. 사용한 모델은 `Hy-MT3-1.8B-Q8_0.gguf`입니다. 파일의 SHA-256은 `03e246991a57d31fe01ac203331e032eabd327ffd0098e570411b811f6119af8`입니다. 모델과 런타임은 배포본에 넣지 않았습니다.
 

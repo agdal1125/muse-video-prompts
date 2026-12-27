@@ -8,25 +8,25 @@
 | --- | --- |
 | Codex나 Claude Code에서 지원하는 생성 도구가 실행되기 전에 멈추기 | 앱별 플러그인을 설치한 뒤 두 훅을 활성화합니다. |
 | 다른 AI 앱에서 검색하고 질문과 초안 받기 | 공용 MCP 서버를 연결합니다. |
-| 영상을 보면서 문장을 직접 고치기 | `local/Muse.html`을 엽니다. |
+| 영상을 보면서 문장을 직접 고치기 | [웹앱 실행 방법](../README.md#설치하고-실행하기)을 따릅니다. |
 
 한 앱에서 플러그인을 설치했다면 같은 MCP를 다시 등록할 필요가 없습니다. 두 플러그인은 같은 코드와 데이터를 사용합니다. 설치 과정에서 도구가 이미지나 영상을 직접 생성하지는 않습니다.
 
 ## 준비
 
-Node.js 22.13 이상이 필요합니다. 공유용 ZIP에는 기본판 플러그인이 빌드되어 있습니다. 압축을 푼 폴더에 `plugin/dist/mcp.mjs`가 있으면 아래 빌드 단계를 건너뛸 수 있습니다. 직접 빌드할 때는 저장소 루트에서 실행합니다.
+Node.js 22.13 이상이 필요합니다. Git으로 복제했거나 GitHub의 소스 ZIP을 풀었다면 `package.json`이 있는 폴더에서 다음 명령을 실행하세요. 이미 웹앱을 설치했다면 두 번째 명령만 실행하면 됩니다.
 
 ```sh
 npm ci --ignore-scripts
 npm run build
 ```
 
-전체 번역을 포함한 빌드는 `local/muse-local/` 아래에 별도 패키지를 만듭니다. 이 폴더가 있다면 다음 명령을 그대로 쓰세요. **Git으로 처음 내려받은 기본판**에서는 `./local/muse-local`을 `.`으로, `./local/muse-local/plugin`을 `./plugin`으로 바꾸면 됩니다. 두 패키지의 이름은 같으므로 원하는 쪽만 등록합니다. [데이터 추가](data.md) 후에는 다시 빌드하고 설치한 사본도 갱신하세요.
+아래 명령은 공개판 기준입니다. [개인용 자료를 추가](data.md)하고 다시 빌드했다면 별도 패키지인 `local/muse-local/`을 선택할 수도 있습니다. 그 경우에만 마켓플레이스 경로 `./`를 `./local/muse-local`로, 한 세션용 경로 `./plugin`을 `./local/muse-local/plugin`으로 바꾸세요. 두 패키지는 이름이 같아서 하나만 등록합니다.
 
 ## Codex
 
 ```sh
-codex plugin marketplace add ./local/muse-local
+codex plugin marketplace add ./
 codex plugin add muse-brief@muse-local
 ```
 
@@ -39,13 +39,13 @@ codex plugin add muse-brief@muse-local
 한 세션만 써 보려면 다음 명령으로 실행합니다.
 
 ```sh
-claude --plugin-dir ./local/muse-local/plugin
+claude --plugin-dir ./plugin
 ```
 
 계속 쓰려면 마켓플레이스로 등록합니다.
 
 ```sh
-claude plugin marketplace add ./local/muse-local
+claude plugin marketplace add ./
 claude plugin install muse-brief@muse-local
 ```
 
@@ -74,7 +74,13 @@ Muse는 AI가 생성기에 넘기려는 장면을 요약하고 사용자가 정�
 
 ## 공용 MCP
 
-`npm ci --ignore-scripts` 후 아래처럼 `mcp.mjs`의 **절대 경로**를 지정합니다. 각 앱의 설정 파일에는 해당 앱의 서버 형식을 따릅니다. JSON 예시는 Windows 경로입니다.
+`npm ci --ignore-scripts`를 실행한 뒤 앱의 설정 파일에 `mcp.mjs`의 **절대 경로**를 지정합니다. 저장소 루트에서 아래 명령으로 경로를 확인할 수 있습니다. 예시의 `D:/muse-video-prompts/mcp.mjs`를 해당 경로로 바꾸세요. Windows에서 JSON이나 TOML에 입력할 때는 경로 구분자로 `/`를 사용할 수 있습니다.
+
+```sh
+node -p "require('node:path').resolve('mcp.mjs')"
+```
+
+JSON 설정 예시입니다.
 
 ```json
 {
@@ -117,7 +123,9 @@ args = ["D:/muse-video-prompts/mcp.mjs"]
 
 ## English quick start
 
-Use the commands under **Codex** or **Claude Code** above. Build first unless the extracted ZIP already contains `plugin/dist/mcp.mjs`. Replace `./local/muse-local` with `.` for the ZIP or a fresh checkout containing the public index only. Review and enable both hooks in `/hooks`, then verify the server in `/mcp`. The plugin already includes MCP.
+Run `npm ci --ignore-scripts` and `npm run build` from the repository root. Use the commands under **Codex** or **Claude Code** above. For a private build containing local texts, change the marketplace path from `./` to `./local/muse-local`, or the single-session path from `./plugin` to `./local/muse-local/plugin`. Review and enable both hooks in `/hooks`, then verify the server in `/mcp`. The plugin already includes MCP.
+
+To use standalone MCP, replace the sample path in the JSON or TOML above with the absolute path to `mcp.mjs` on your machine. From the repository root, run `node -p "require('node:path').resolve('mcp.mjs')"` to see it.
 
 Review the hooks again after a Codex plugin update, even if the version and hook command stayed the same. A change to a bundled script can invalidate approval. Generation may proceed without the interview while the hooks are inactive.
 
