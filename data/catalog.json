@@ -9147,53 +9147,6 @@
     ]
   },
   {
-    "id": "windblown-hair-pine-three-gazes",
-    "title": {
-      "ko": "솔가지 사이로 세 번 마주친 시선",
-      "en": "Windblown Hair by the Pine: Three Gazes"
-    },
-    "brief": {
-      "ko": "숲길의 소나무 곁에서 바람이 머리카락을 눈앞으로 옮긴다. 세 번의 눈맞춤에 맞춰 거리를 조절한다.",
-      "en": "Stay close beside a pine tree as wind lifts hair across the eyes. Vary the distance across three glances into the camera."
-    },
-    "kind": "video",
-    "category": "cinematic-story",
-    "ratio": "4:3",
-    "seconds": 10,
-    "reference": false,
-    "versions": [
-      {
-        "id": "windblown-hair-pine-three-gazes",
-        "repo": "awesome",
-        "category": "cinematic-story",
-        "kind": "video",
-        "lang": "Chinese + English",
-        "title": "Windblown Hair by the Pine: Three Gazes",
-        "zh": "松树旁风吹发丝与三次对视",
-        "tags": [
-          "Cinematic",
-          "Portrait",
-          "Close-Up"
-        ],
-        "post": "https://x.com/nanajiang8888/status/2134660621287514525",
-        "author": "@nanajiang8888",
-        "gallery": "https://www.museaigen.com/gallery/windblown-hair-pine-three-gazes",
-        "source": "https://github.com/museaigen/awesome-muse-prompts/blob/cbd4c448810a842ac4a53b82ef4d82ea5e1816de/README.md",
-        "seconds": 10,
-        "ratio": "4:3",
-        "reference": false,
-        "media": {
-          "url": "https://img.museaigen.com/datasite/results/videos/9eacd8a5-2db4-424b-a0f5-1c5bf27d5254.mp4",
-          "poster": "https://img.museaigen.com/datasite/covers/2548f509-2e27-4587-a232-f8511e5a61f0.webp",
-          "seconds": 10.0,
-          "moov": "bb965c780fd126a4e6c8989c037568f0980b8f45e13218fc7ee3bf1136922cfb",
-          "width": 960,
-          "height": 720
-        }
-      }
-    ]
-  },
-  {
     "id": "urban-girl-daily-vlog-day-in-the-life",
     "title": {
       "ko": "도시의 하루를 담은 브이로그",
@@ -10014,6 +9967,10 @@
           "moov": "88679f3a339a0cf8061a2de4a93db081305ec42ed706db676f6175d76d1af1c9",
           "width": 1080,
           "height": 1920
+        },
+        "note": {
+          "ko": "첫 구도에서는 목도리를 두 바퀴, 의상 설명에서는 두 바퀴 반 감도록 지정합니다.",
+          "en": "The opening description specifies two scarf wraps while the wardrobe section asks for two and a half."
         }
       }
     ]
@@ -11689,8 +11646,8 @@
       "en": "Two Glances in the Forest Breeze"
     },
     "brief": {
-      "ko": "나뭇잎 그림자 아래에서 바람이 머리카락을 들어 올린다. 두 번 렌즈를 바라보는 사이에 햇빛이 바뀐다.",
-      "en": "Work beneath moving leaf shadows on a forest path. Change the light between two glances as wind lifts strands of hair."
+      "ko": "숲길의 소나무 곁에서 바람이 머리카락을 들어 올린다. 두 번 렌즈를 바라보는 사이에 햇빛이 바뀐다.",
+      "en": "Frame a pine beside a shaded forest path. Change the light between two glances as wind lifts strands of hair."
     },
     "kind": "video",
     "category": "cinematic-story",
@@ -11725,6 +11682,39 @@
           "moov": "a9fcfae0360193fbc7792e0a1c31571ab3e89acb758b62f5d76435aac740a468",
           "width": 960,
           "height": 720
+        }
+      },
+      {
+        "id": "windblown-hair-pine-three-gazes",
+        "repo": "awesome",
+        "category": "cinematic-story",
+        "kind": "video",
+        "lang": "Chinese + English",
+        "title": "Windblown Hair by the Pine: Three Gazes",
+        "zh": "松树旁风吹发丝与三次对视",
+        "tags": [
+          "Cinematic",
+          "Portrait",
+          "Close-Up"
+        ],
+        "post": "https://x.com/nanajiang8888/status/2134660621287514525",
+        "author": "@nanajiang8888",
+        "gallery": "https://www.museaigen.com/gallery/windblown-hair-pine-three-gazes",
+        "source": "https://github.com/museaigen/awesome-muse-prompts/blob/cbd4c448810a842ac4a53b82ef4d82ea5e1816de/README.md",
+        "seconds": 10,
+        "ratio": "4:3",
+        "reference": false,
+        "media": {
+          "url": "https://img.museaigen.com/datasite/results/videos/9eacd8a5-2db4-424b-a0f5-1c5bf27d5254.mp4",
+          "poster": "https://img.museaigen.com/datasite/covers/2548f509-2e27-4587-a232-f8511e5a61f0.webp",
+          "seconds": 10.0,
+          "moov": "bb965c780fd126a4e6c8989c037568f0980b8f45e13218fc7ee3bf1136922cfb",
+          "width": 960,
+          "height": 720
+        },
+        "note": {
+          "ko": "출처 제목은 시선이 세 번 마주친다고 하지만 본문은 나무 그늘과 밝은 하늘 앞에서 두 번 눈을 맞춥니다. ‘숲길의 바람과 두 번의 눈맞춤’과 시간 구간이 모두 같습니다.",
+          "en": "The original title says three gazes. The script describes two, in the shade and against the bright sky. All intervals match Two Glances in the Forest Breeze."
         }
       }
     ]
@@ -12626,6 +12616,10 @@
           "moov": "add13187cb75efecc8e76ad86ac53513047029ef4cc002c38217b9d44fbf46b7",
           "width": 720,
           "height": 1280
+        },
+        "note": {
+          "ko": "원문은 마지막 구간에서 카메라가 경사를 따라 느려지는 대목에서 끊깁니다.",
+          "en": "The source breaks off as the camera slows down the slope in the final shot."
         }
       }
     ]

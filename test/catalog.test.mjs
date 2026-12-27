@@ -13,10 +13,10 @@ const versions = cards.flatMap(c => c.versions);
 const lib = library();
 
 test('every pinned input appears in exactly one bilingual group', () => {
-  assert.equal(cards.length,306);
+  assert.equal(cards.length,305);
   assert.equal(versions.length,339);
   assert.equal(new Set(versions.map(v => v.id)).size,339);
-  assert.equal(Object.keys(merges).length,29);
+  assert.equal(Object.keys(merges).length,30);
   const links = ['post','gallery','source'];
   for (const c of cards) {
     assert.ok(categories[c.category]);
@@ -55,9 +55,9 @@ test('usable examples, distinct links and uncertain media are separate counts', 
   assert.equal(new Set(clips.map(c => c.url)).size,229);
   assert.equal(new Set(clips.map(c => c.moov)).size,211);
   assert.ok(clips.every(c => c.width > 0 && c.height > 0 && c.seconds > 0 && c.poster));
-  assert.equal(lib.search().length,294);
-  assert.equal(lib.search({previewOnly:true}).length,203);
-  assert.equal(lib.search({previewOnly:true, timedOnly:true}).length,119);
+  assert.equal(lib.search().length,293);
+  assert.equal(lib.search({previewOnly:true}).length,202);
+  assert.equal(lib.search({previewOnly:true, timedOnly:true}).length,118);
   assert.equal(lib.search({kind:'image',previewOnly:true}).length,12);
   for (const query of ['MV170','MV205']) assert.equal(lib.search({query,previewOnly:true}).length,0);
 });
@@ -67,6 +67,10 @@ test('search handles Korean spacing, source aliases, combined filters and script
     assert.equal(lib.search({query})[0].card.id,'MV001');
   assert.equal(lib.search({query:'mv006'})[0].card.id,'MV003');
   assert.equal(lib.get('mv006').version.id,'MV006');
+  const pine = lib.get('windblown-hair-pine-three-gazes');
+  assert.equal(pine.card.id,'forest-breeze-two-glances');
+  assert.equal(lib.cues(pine.version.id,'ko').length,33);
+  assert.notEqual(pine.version.media.url,pine.card.versions[0].media.url);
   assert.equal(lib.search({query:'MV055',ratio:'16:9'}).length,0);
   assert.equal(lib.search({query:'MV120',ratio:'16:9'})[0].version.ratio,'16:9');
   assert.equal(lib.search({query:'MV049',ratio:'9:16'})[0].version.ratio,'9:16');
@@ -123,7 +127,7 @@ test('every cue has a searchable label in both languages, including alternate ve
     count += ko.length;
   }
   assert.equal(count,1739);
-  assert.equal(totals.primary.cues,1583);
+  assert.equal(totals.primary.cues,1550);
   assert.equal(clock(1.5),'0:01.5');
   assert.equal(clock(70.112),'1:10.112');
 });

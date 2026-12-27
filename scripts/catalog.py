@@ -136,7 +136,7 @@ def build():
                               kind=main["kind"], category=main["category"],
                               ratio=main.get("ratio"), seconds=main.get("seconds"),
                               reference=any(v["reference"] for v in group), versions=group))
-    assert not entries and not merges and len(cards) == 306
+    assert not entries and not merges and len(cards) == 305
     return cards
 
 

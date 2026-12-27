@@ -17,10 +17,10 @@ Open [the library](http://127.0.0.1:4371/) and select **EN**. Press `/` and sear
 
 In a full-text build, selecting a cue also highlights its timestamp in the prompt. Switch between Korean, English and the source to compare the same passage. Text navigation works even if the video is missing or unavailable.
 
-- 294 video scenes and 12 stills, consolidated from 339 source versions. Switch versions to compare credits and results.
-- 203 video scenes have direct preview links. Two other scenes have related media only. All 12 stills link to results.
-- 1,583 script cues with searchable Korean and English labels across 184 primary video prompts. 119 have both cues and direct previews. Timestamps come from the writer's instructions and may differ from events in the generated clip.
-- All 306 cards include original Korean and English short adaptations, source credits and links. Full texts, translations and cached covers are local additions. See [data and rebuild instructions](docs/data.md).
+- 293 video scenes and 12 stills, consolidated from 339 source versions. Switch versions to compare credits and results.
+- 202 video scenes have direct preview links. Two other scenes have related media only. All 12 stills link to results.
+- 1,550 script cues with searchable Korean and English labels across 183 primary video prompts. 118 have both cues and direct previews. Timestamps come from the writer's instructions and may differ from events in the generated clip.
+- All 305 cards include original Korean and English short adaptations, source credits and links. Full texts, translations and cached covers are local additions. See [data and rebuild instructions](docs/data.md).
 
 Playback contacts the original media host. A build without cached covers also requests those covers. Search and editing run locally. No generation API key is required.
 
